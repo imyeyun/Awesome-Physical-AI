@@ -27,9 +27,9 @@
     environments: 527
     robots: 22
   stats:
-    github_stars: 2101
-    hf_downloads: 18052
-    last_updated: '2026-11-22'
+    github_stars: 2109
+    hf_downloads: 13614
+    last_updated: '2026-11-29'
     github_forks: 130
   added_date: '2023-10-13'
   tags:
@@ -66,9 +66,9 @@
     environments: 564
     robots: 1
   stats:
-    github_stars: 474
+    github_stars: 475
     hf_downloads: 0
-    last_updated: '2026-11-22'
+    last_updated: '2026-11-29'
     github_forks: 105
   added_date: '2024-03-19'
   tags:
@@ -105,7 +105,7 @@
   stats:
     github_stars: 295
     hf_downloads: 0
-    last_updated: '2026-11-22'
+    last_updated: '2026-11-29'
     github_forks: 36
   added_date: '2023-08-24'
   tags:
@@ -147,7 +147,7 @@
   stats:
     github_stars: 117
     hf_downloads: 0
-    last_updated: '2026-11-22'
+    last_updated: '2026-11-29'
     github_forks: 15
   added_date: '2023-07-02'
   tags:
@@ -181,10 +181,10 @@
     environments: 4
     robots: 1
   stats:
-    github_stars: 2564
+    github_stars: 2584
     hf_downloads: 0
-    last_updated: '2026-11-22'
-    github_forks: 533
+    last_updated: '2026-11-29'
+    github_forks: 535
   added_date: '2023-06-05'
   tags:
   - benchmark
@@ -220,10 +220,10 @@
     environments: 20
     robots: 8
   stats:
-    github_stars: 3534
-    hf_downloads: 275
-    last_updated: '2026-11-22'
-    github_forks: 569
+    github_stars: 3559
+    hf_downloads: 254
+    last_updated: '2026-11-29'
+    github_forks: 575
   added_date: '2023-02-09'
   tags:
   - benchmark
@@ -260,7 +260,7 @@
   stats:
     github_stars: 368
     hf_downloads: 0
-    last_updated: '2026-11-22'
+    last_updated: '2026-11-29'
     github_forks: 30
   added_date: '2022-10-04'
   tags:
@@ -299,7 +299,7 @@
   stats:
     github_stars: 807
     hf_downloads: 0
-    last_updated: '2026-11-22'
+    last_updated: '2026-11-29'
     github_forks: 129
   added_date: '2024-03-15'
   tags:
@@ -332,10 +332,10 @@
     environments: 50
     robots: 1
   stats:
-    github_stars: 1907
+    github_stars: 1910
     hf_downloads: 0
-    last_updated: '2026-11-22'
-    github_forks: 358
+    last_updated: '2026-11-29'
+    github_forks: 359
   added_date: '2019-10-23'
   tags:
   - benchmark
@@ -372,7 +372,7 @@
   stats:
     github_stars: 390
     hf_downloads: 0
-    last_updated: '2026-11-22'
+    last_updated: '2026-11-29'
   added_date: '2023-09-05'
   tags:
   - semantic-augmentation
