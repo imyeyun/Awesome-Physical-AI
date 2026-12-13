@@ -27,9 +27,9 @@
     environments: 527
     robots: 22
   stats:
-    github_stars: 2114
-    hf_downloads: 10891
-    last_updated: '2026-12-06'
+    github_stars: 2120
+    hf_downloads: 10839
+    last_updated: '2026-12-13'
     github_forks: 131
   added_date: '2023-10-13'
   tags:
@@ -66,10 +66,10 @@
     environments: 564
     robots: 1
   stats:
-    github_stars: 475
+    github_stars: 477
     hf_downloads: 0
-    last_updated: '2026-12-06'
-    github_forks: 105
+    last_updated: '2026-12-13'
+    github_forks: 108
   added_date: '2024-03-19'
   tags:
   - in-the-wild
@@ -103,9 +103,9 @@
     environments: 24
     robots: 1
   stats:
-    github_stars: 295
+    github_stars: 296
     hf_downloads: 0
-    last_updated: '2026-12-06'
+    last_updated: '2026-12-13'
     github_forks: 35
   added_date: '2023-08-24'
   tags:
@@ -145,10 +145,10 @@
     environments: 0
     robots: 10
   stats:
-    github_stars: 117
+    github_stars: 119
     hf_downloads: 0
-    last_updated: '2026-12-06'
-    github_forks: 16
+    last_updated: '2026-12-13'
+    github_forks: 17
   added_date: '2023-07-02'
   tags:
   - multi-sensor
@@ -181,10 +181,10 @@
     environments: 4
     robots: 1
   stats:
-    github_stars: 2595
+    github_stars: 2611
     hf_downloads: 0
-    last_updated: '2026-12-06'
-    github_forks: 535
+    last_updated: '2026-12-13'
+    github_forks: 536
   added_date: '2023-06-05'
   tags:
   - benchmark
@@ -220,10 +220,10 @@
     environments: 20
     robots: 8
   stats:
-    github_stars: 3572
-    hf_downloads: 207
-    last_updated: '2026-12-06'
-    github_forks: 578
+    github_stars: 3585
+    hf_downloads: 184
+    last_updated: '2026-12-13'
+    github_forks: 584
   added_date: '2023-02-09'
   tags:
   - benchmark
@@ -258,9 +258,9 @@
     environments: 1
     robots: 1
   stats:
-    github_stars: 367
+    github_stars: 368
     hf_downloads: 0
-    last_updated: '2026-12-06'
+    last_updated: '2026-12-13'
     github_forks: 30
   added_date: '2022-10-04'
   tags:
@@ -297,9 +297,9 @@
     environments: 27
     robots: 1
   stats:
-    github_stars: 809
+    github_stars: 807
     hf_downloads: 0
-    last_updated: '2026-12-06'
+    last_updated: '2026-12-13'
     github_forks: 129
   added_date: '2024-03-15'
   tags:
@@ -332,10 +332,10 @@
     environments: 50
     robots: 1
   stats:
-    github_stars: 1912
+    github_stars: 1916
     hf_downloads: 0
-    last_updated: '2026-12-06'
-    github_forks: 362
+    last_updated: '2026-12-13'
+    github_forks: 365
   added_date: '2019-10-23'
   tags:
   - benchmark
@@ -372,7 +372,7 @@
   stats:
     github_stars: 390
     hf_downloads: 0
-    last_updated: '2026-12-06'
+    last_updated: '2026-12-13'
   added_date: '2023-09-05'
   tags:
   - semantic-augmentation
