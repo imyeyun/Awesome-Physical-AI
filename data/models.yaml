@@ -21,10 +21,10 @@
   - pytorch
   communication: []
   stats:
-    github_stars: 29582
-    github_forks: 6301
+    github_stars: 29721
+    github_forks: 6346
     hf_downloads: 0
-    last_updated: '2026-12-20'
+    last_updated: '2026-12-27'
   added_date: '2024-06-01'
   tags:
   - imitation-learning
@@ -55,10 +55,10 @@
   - pytorch
   communication: []
   stats:
-    github_stars: 15054
-    github_forks: 2717
+    github_stars: 15106
+    github_forks: 2723
     hf_downloads: 0
-    last_updated: '2026-12-20'
+    last_updated: '2026-12-27'
   added_date: '2024-10-31'
   tags:
   - foundation-model
@@ -87,10 +87,10 @@
   - pytorch
   communication: []
   stats:
-    github_stars: 7429
-    github_forks: 890
-    hf_downloads: 52317
-    last_updated: '2026-12-20'
+    github_stars: 7451
+    github_forks: 896
+    hf_downloads: 53899
+    last_updated: '2026-12-27'
   added_date: '2024-06-13'
   tags:
   - VLA
@@ -119,10 +119,10 @@
   - jax
   communication: []
   stats:
-    github_stars: 1875
-    github_forks: 288
-    hf_downloads: 203
-    last_updated: '2026-12-20'
+    github_stars: 1880
+    github_forks: 292
+    hf_downloads: 163
+    last_updated: '2026-12-27'
   added_date: '2023-10-01'
   tags:
   - generalist
@@ -151,10 +151,10 @@
   communication:
   - ros2
   stats:
-    github_stars: 2382
-    github_forks: 441
+    github_stars: 2391
+    github_forks: 442
     hf_downloads: 0
-    last_updated: '2026-12-20'
+    last_updated: '2026-12-27'
   added_date: '2023-04-01'
   tags:
   - ALOHA
@@ -183,10 +183,10 @@
   - pytorch
   communication: []
   stats:
-    github_stars: 4782
+    github_stars: 4793
     github_forks: 870
     hf_downloads: 0
-    last_updated: '2026-12-20'
+    last_updated: '2026-12-27'
   added_date: '2023-03-07'
   tags:
   - diffusion
@@ -217,10 +217,10 @@
   communication:
   - ros2
   stats:
-    github_stars: 4493
-    github_forks: 731
+    github_stars: 4494
+    github_forks: 733
     hf_downloads: 0
-    last_updated: '2026-12-20'
+    last_updated: '2026-12-27'
   added_date: '2024-01-04'
   tags:
   - mobile-manipulation
@@ -250,9 +250,9 @@
   - ros2
   stats:
     github_stars: 852
-    github_forks: 121
+    github_forks: 120
     hf_downloads: 0
-    last_updated: '2026-12-20'
+    last_updated: '2026-12-27'
   added_date: '2024-06-14'
   tags:
   - humanoid
@@ -282,10 +282,10 @@
   communication:
   - ros2
   stats:
-    github_stars: 8510
-    github_forks: 1572
-    hf_downloads: 567
-    last_updated: '2026-12-20'
+    github_stars: 8534
+    github_forks: 1580
+    hf_downloads: 583
+    last_updated: '2026-12-27'
   added_date: '2025-03-19'
   tags:
   - humanoid
@@ -316,7 +316,7 @@
     github_stars: 439
     github_forks: 36
     hf_downloads: 0
-    last_updated: '2026-12-20'
+    last_updated: '2026-12-27'
   added_date: '2023-11-02'
   tags:
   - VLA
@@ -348,7 +348,7 @@
     github_stars: 310
     github_forks: 15
     hf_downloads: 0
-    last_updated: '2026-12-20'
+    last_updated: '2026-12-27'
   added_date: '2024-01-01'
   tags:
   - video-pretraining
@@ -379,8 +379,8 @@
   stats:
     github_stars: 287
     github_forks: 38
-    hf_downloads: 155
-    last_updated: '2026-12-20'
+    hf_downloads: 137
+    last_updated: '2026-12-27'
   added_date: '2024-08-21'
   tags:
   - cross-embodiment
